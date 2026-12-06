@@ -1,4 +1,21 @@
+<div align="center">
+
+<img src="apps/web/public/logo.svg" width="72" height="72" alt="Converter Hub logo">
+
 # Converter Hub
+
+**Convert files without sending them anywhere.**
+
+6 tools · SQL dumps from 24 engines · nothing is uploaded · works offline once loaded
+
+[**Open the app**](https://convert-hub-web.vercel.app) · [**Changelog**](CHANGELOG.md) · [**Security**](SECURITY.md) · [**Contributing**](CONTRIBUTING.md)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/converter-hub-home-light.png">
+  <img src=".github/assets/converter-hub-home-dark.png" width="100%" alt="Converter Hub home: drop any file and the right tool opens with it">
+</picture>
+
+</div>
 
 Local-first tools for turning one file into the files you actually want. Every
 tool reads your file in the browser and writes the result back to it: nothing is
@@ -8,6 +25,35 @@ No SQL from your files is ever executed. A dump is parsed as text and never
 replayed. A SQLite database is opened read-only by a SQLite engine running in
 your browser, which reads its tables and nothing else - no triggers fire, no
 extensions load, and the file you selected is never written to.
+
+## Overview
+
+### 1. Extract tables from a database
+
+Open a SQL dump from any of 24 engines, a SQLite or Firebird database, a SQL Server backup or a dBase table. Pick the database, preview the tables, and export only the ones you need.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/converter-hub-sql-light.png">
+  <img src=".github/assets/converter-hub-sql-dark.png" width="100%" alt="SQL tool with a MySQL dump open and the customers table in the preview">
+</picture>
+
+### 2. Split a spreadsheet
+
+One file per sheet, as XLSX, CSV, JSON, Markdown or SQL, packaged as a ZIP. Empty sheets are flagged before you export.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/converter-hub-spreadsheet-light.png">
+  <img src=".github/assets/converter-hub-spreadsheet-dark.png" width="100%" alt="Spreadsheet tool with four sheets found and the Clients sheet in the preview">
+</picture>
+
+### 3. Convert structured data
+
+CSV, TSV, JSON, JSON Lines, YAML or XML in, and any of eight formats out, as a single file.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset=".github/assets/converter-hub-data-light.png">
+  <img src=".github/assets/converter-hub-data-dark.png" width="100%" alt="Data tool with a CSV loaded and the output formats to choose from">
+</picture>
 
 ## Tools
 
