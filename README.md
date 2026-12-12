@@ -8,7 +8,7 @@
 
 6 tools · SQL dumps from 24 engines · nothing is uploaded · works offline once loaded
 
-[**Open the app**](https://convert-hub-web.vercel.app) · [**Changelog**](CHANGELOG.md) · [**Security**](SECURITY.md) · [**Contributing**](CONTRIBUTING.md)
+[**Open the app**](https://converterhub.di0rio.dev) · [**Changelog**](CHANGELOG.md) · [**Security**](SECURITY.md) · [**Contributing**](CONTRIBUTING.md)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset=".github/assets/converter-hub-home-light.png">
