@@ -117,6 +117,8 @@ describe('markdownToHtml: the file it writes', () => {
     expect(html).toMatch(
       /<meta http-equiv="Content-Security-Policy" content="default-src 'none'; [^"]*">/,
     )
+    expect(html).toContain("img-src 'self' data: blob:")
+    expect(html).not.toContain('img-src http:')
     expect(html).not.toMatch(/script-src[^"]*'unsafe-inline'/)
   })
 
