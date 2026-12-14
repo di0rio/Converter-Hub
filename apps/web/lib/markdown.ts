@@ -20,7 +20,8 @@ function safeUrl(href: string): string | null {
 
 // Defence in depth: whatever opens the file runs no script, even if the
 // escaping below missed something.
-const CSP = "default-src 'none'; img-src http: https:; style-src 'unsafe-inline'"
+const CSP =
+  "default-src 'none'; img-src 'self' data: blob:; style-src 'unsafe-inline'"
 
 export async function markdownToHtml(
   markdown: string,
