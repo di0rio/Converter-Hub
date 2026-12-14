@@ -125,7 +125,7 @@ export function useSqlDump() {
         setError(
           err instanceof UnsupportedFormatError
             ? err.message
-            : 'That file could not be read as a database dump.',
+            : 'That file could not be read as a database dump. Choose a .sql dump or a database file.',
         )
         return false
       }

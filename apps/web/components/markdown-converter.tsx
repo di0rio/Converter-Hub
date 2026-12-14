@@ -69,7 +69,7 @@ export function MarkdownConverter() {
       setError(null)
     } catch {
       setError(
-        'That file could not be read. It may have been moved or renamed.',
+        'That file could not be read. It may have been moved or renamed. Choose it again.',
       )
     }
   }

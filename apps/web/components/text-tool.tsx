@@ -159,7 +159,7 @@ export function TextTool({ id }: { id: TextToolId }) {
       setFileError(null)
     } catch {
       setFileError(
-        'That file could not be read. It may have been moved or renamed.',
+        'That file could not be read. It may have been moved or renamed. Choose it again.',
       )
     }
   }
