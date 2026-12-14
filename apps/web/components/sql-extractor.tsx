@@ -181,7 +181,7 @@ export function SqlExtractor({
         .then((content) => loadFile(content, file.name))
         .catch(() => {
           reportFileError(
-            'That file could not be read. It may have been moved or renamed.',
+            'That file could not be read. It may have been moved or renamed. Choose it again.',
           )
         })
     },
